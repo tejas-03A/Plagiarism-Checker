@@ -1,0 +1,17 @@
+controller\HomeController.class
+controller\PlagarismCheckerController.class
+controller\CustomErrorController.class
+model\UploadedFile.class
+model\PlagarismDocument.class
+dto\PlagarismRequest.class
+utils\DocxReader.class
+utils\TextProcessor.class
+controller\FileController.class
+service\PlagarismCheckerService.class
+utils\PdfReader.class
+service\FileService.class
+service\PlagarismService.class
+repository\PlagarismDocumentRepository.class
+repository\FileRepository.class
+com\tejas\plagarism\PlagarismCheckerApplication.class
+utils\PdfGenerator.class
